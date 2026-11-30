@@ -1,3 +1,3 @@
 class AutoCleaner:
-    def fit_transform(self, data_frame):
-        return data_frame.fillna({"name": "Unknown", "age": 0})
+    def fit_transform(self, input_data):
+        return input_data.fillna({"name": "Unknown", "age": 0})
