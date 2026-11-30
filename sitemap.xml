@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://neyugn261.github.io/pydataclean-lab/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://neyugn261.github.io/pydataclean-lab/explanation/architecture-design/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://neyugn261.github.io/pydataclean-lab/how-to/handle-custom-null/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://neyugn261.github.io/pydataclean-lab/reference/api-autocleaner/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://neyugn261.github.io/pydataclean-lab/tutorials/first-clean/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+</urlset>
